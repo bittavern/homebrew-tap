@@ -1,6 +1,6 @@
 cask "arbitr" do
-  version "0.0.28"
-  sha256 "2d1103b0081a4942d951d3c935abcf95025ac2ae2d6fc97f8d25bcd3b27635e4"
+  version "0.0.29"
+  sha256 "e230c6c013b1347f4715134a24ad414fc7ed34b3d2deecb895041162d12bfa67"
 
   url "https://arbitr.bittavern.io/api/download/Arbitr-#{version}.zip"
   name "Arbitr"
